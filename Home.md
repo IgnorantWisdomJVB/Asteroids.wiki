@@ -1,4 +1,4 @@
-Asteroids Game Project Wiki
+
 Overview
 The Asteroids Game Project is an expansive space-themed game that encompasses ship upgrades, space travel, new areas, new enemies, menus, sounds, and challenges. The project aims to provide an immersive gaming experience, allowing players to explore various facets of space, engage in battles, upgrade their ships, and complete unique challenges.
 
